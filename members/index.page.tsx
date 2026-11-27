@@ -1,9 +1,9 @@
 export const title = "Members";
 
-function memberElement({ homepage, name }: ELL.Member) {
+function memberElement({ homepage, name, description }: ELL.Member) {
   return (
     <li>
-      {homepage ? <a href={homepage}>{name}</a> : <span>{name}</span>}
+      {homepage ? <a href={homepage}>{name}</a> : <span>{name}</span>} {description}
     </li>
   );
 }
@@ -55,7 +55,7 @@ export default function ({ members }: ELL.Data, _helpers: Lume.Helpers) {
       { memberList(members, "Professor", "Professor") }
       { memberList(members, "PhD", "PhD Students") }
       { memberList(members, "MS", "MS Students") }
-      { alumniList(members) }
+      { memberList(members, "alumni", "Alumni") }
     </>
   );
 }

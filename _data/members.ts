@@ -17,6 +17,7 @@ const members: Member[] = [
     id: "@jaebin.lee",
     name: "Jaebin Lee",
     position: "MS",
+    description: "(Integrated MS+PhD)",
   },
   {
     id: "@haemin.lee",
@@ -32,6 +33,7 @@ const members: Member[] = [
     id: "@cheolseok.kang",
     name: "Cheolseok Kang",
     position: "MS",
+    description: "(Integrated MS+PhD)",
   },
   {
     id: "@hyeonho.kim",
