@@ -50,6 +50,22 @@ const members: Member[] = [
     name: "Eungyu Choi",
     position: "MS",
   },
+  {
+    id: "@haeju.cheon",
+    name: "Haeju Cheon",
+    position: "MS",
+  },
+  {
+    id: "@yunwoo.baek",
+    name: "Yunwoo Baek",
+    position: "MS",
+  },
+  {
+    id: "@syungkyu.kim",
+    name: "Syungkyu Kim",
+    position: "MS",
+    description: "(2027.09 ~)",
+  },
 
   // Alumni
   {

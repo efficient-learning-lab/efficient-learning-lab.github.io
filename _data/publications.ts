@@ -41,6 +41,74 @@ export interface Publication {
 
 const publications: Publication[] = [
   {
+    id: "GradPAO",
+    date: "2026-04-26",
+    type: "Conference",
+    title: "GradPAO: Gradient-Based Pseudo-Anomaly Optimization for Tabular Anomaly Detection",
+    authors: [
+      "@cheolseok.kang",
+      "Hye-Seung Cho",
+      "Moonjung Eo",
+      "@hankook",
+    ].map(findMember),
+    description: [
+      "- International Conference on Learning Representations (**ICLR**), 2027",
+    ].join("\n"),
+  },
+  {
+    id: "CoLP",
+    date: "2026-04-26",
+    type: "Conference",
+    title: "Latent Propagation for Continual-Context Time-Series Forecasting",
+    authors: [
+      "@jaebin.lee",
+      "@hankook",
+    ].map(findMember),
+    description: [
+      "- International Conference on Learning Representations (**ICLR**), 2027",
+    ].join("\n"),
+  },
+  {
+    id: "IDSA",
+    date: "2026-04-26",
+    type: "Conference",
+    title: "Rethinking Spatial Alignment in UDA for Wearable Multivariate Time Series: A Diagnostic Analysis and a Simple Remedy",
+    authors: [
+      "Jaehyun Bae",
+      "Heesoo Jung",
+      "@hankook",
+      "Hogun Park",
+    ].map(findMember),
+    description: [
+      "- International Conference on Learning Representations (**ICLR**), 2027",
+    ].join("\n"),
+  },
+  {
+    id: "Chronos-iEEG",
+    date: "2026-02-16",
+    type: "Workshop",
+    title: "Chronos-iEEG: One Frozen Encoder for Every Omni-iEEG Task with Morlet Spectral Features",
+    authors: [
+      "Sangjun Han",
+      "@jaebin.lee",
+      "Junhyeok Kang",
+      "Minjae Kim",
+      "Seunghan Lee",
+      "Jaehoon Lee",
+      "Jun Seo",
+      "Tae Yoon Lim",
+      "Dongwan Kang",
+      "Hwanil Choi",
+      "Sungdong Yoo",
+      "@hankook",
+      "Soonyoung Lee",
+      "Wonbin Ahn",
+    ].map(findMember),
+    description: [
+      "- AAAI Medical World Models Workshop, 2027",
+    ].join("\n"),
+  },
+  {
     id: "RDD",
     date: "2026-06-03",
     type: "Conference",

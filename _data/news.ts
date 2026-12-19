@@ -5,6 +5,14 @@ export interface News {
 
 export default [
   {
+    date: "2026-12",
+    content: "Three papers were accepted to ICLR 2027."
+  },
+  {
+    date: "2026-12",
+    content: "One paper was accepted to AAAI Medical World Models Workshop 2027."
+  },
+  {
     date: "2026-02",
     content: "Two papers were accepted to CVPR 2026 (one in the Findings track)."
   },
